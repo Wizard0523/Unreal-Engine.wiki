@@ -1,6 +1,8 @@
 1. I created an unreal engine project called GitHub
 
-2. I enabled version control in the UE project "GitHub"
+2. I enabled version control in the UE project "GitHub" <br>
+![image](https://github.com/Wizard0523/Unreal-Engine/assets/114694086/b4554e29-eaf5-49c3-8038-130d84437743)
+
 
 3. I installed GitHub Desktop, then cloned this repository to Git Hub Desktop.
 
