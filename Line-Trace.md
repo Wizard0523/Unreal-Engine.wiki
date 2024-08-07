@@ -15,8 +15,14 @@ A boolean value.
 
 ### What arguments does LineTraceSingleByChannel take?
 
-1. A hit object with information about the object that is collided with?
-2. 
+![image](https://github.com/user-attachments/assets/ab4d23a0-4522-40df-9dce-0aed1d1a9590)
+
+
+1. A reference to FHitResult: https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Engine/Engine/FHitResult?application_version=5.1
+2. An FVector start location, i.e. the camera location
+3. An FVector end location, i.e. camera location->getForwardVector() * range?
+4. ECollision Channel -- the channel to test for collisions?
+5. 
 
 ### Tangent: where can I find built in UE functions? <br>
 
