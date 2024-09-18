@@ -10,3 +10,5 @@ AddMovementInput() takes a vector as an argument, and moves the actor in that di
 2. in PlayerCharacterBP blueprint graph, use jump input event and function. 
 
 ## Camera Movement
+1. Bind look right/left and up/down to axes
+2. 
