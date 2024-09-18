@@ -6,5 +6,7 @@
 AddMovementInput() takes a vector as an argument, and moves the actor in that direction? It is a member of UPawnMovement, which is inherited by UPlayerMovement, which is included in ACharacter by default
 
 ## Jump
+1. Bind Jump to action
+2. in PlayerCharacterBP blueprint graph, use jump input event and function. 
 
 ## Camera Movement
