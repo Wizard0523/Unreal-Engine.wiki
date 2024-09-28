@@ -13,7 +13,8 @@ https://www.geeksforgeeks.org/templates-cpp/
 
 
 ## Interfaces
---classes can inherit from multiple classes, however in UE, a class can only inherit from one UClass(?) class. UInterface does not inherit from UClass, a class can inherit from both UClass and UInterface. In this sense two classes may not have the same parent UClass class, but still have some common functionality shared by UInterface.
-
 * interface classes use UINTERFACE macro instead of UCLASS
 * interface classes inherit from UInterface instead of UObject
+
+--classes can inherit from multiple classes, however in UE, a class can only inherit from one UClass(UObject?) class. UInterface does not inherit from UClass, a class can inherit from both UClass and UInterface. In this sense two classes may not have the same parent UClass class, but still have some common functionality shared by UInterface.
+
