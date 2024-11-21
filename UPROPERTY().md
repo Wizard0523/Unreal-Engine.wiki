@@ -20,6 +20,9 @@ properties marked with visibleAnywhere, are visible in all property windows (det
 ### EditAnywhere
 similar to VisibleAnywhere except that the values of the property can be changed
 
+### EditDefaultsOnly
+I haven't looked this one up, but it seems to make a variable visible inside of a child blueprint class
+
 ### VisibleDefaultsOnly
 makes property visible to in blueprint classes, but not instances. Basically, it makes a property visible and read-only
 
@@ -28,3 +31,4 @@ Alternatively, this makes a property visible within the instance only.
 
 ### BlueprintReadOnly and BlueprintReadWrite
 these expose properties to the blueprint graph
+
