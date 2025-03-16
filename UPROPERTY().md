@@ -5,6 +5,17 @@ When should I tag properties with specifiers?
 * When referencing a UObject?
 * 
 
+Tag properties with UPROPERTY() if: <br>
+1. you want to expose it to blueprints <br>
+or <br>
+2. you want to enable garbage collection -- otherwise, C++ does not have garbage collection, i.e. use new and delete
+
+Additional functionality: <br>
+1. can tag a property for replication across clients
+2. Serialization -- allows properties to be saved and loaded
+3. 
+
+
 Important note about specifiers: <br>
 some specifiers are incompatible with others. Example: EditDefaultsOnly is incompatible with any of the "Visible" specifiers
 
